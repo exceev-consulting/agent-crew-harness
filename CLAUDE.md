@@ -13,6 +13,10 @@ helpers and installer. Read README.md, then docs/architecture.md and docs/securi
 - `tests/`: no network, no real secret, `tests/fixtures/harness.json`.
 - `skills/`: harness-install, harness-profile, harness-doctor (this repository is also a Claude Code plugin).
 
+- `status-board/app/`: the status board page. After a visual change, run `status-board/build.sh` (add `--snapshot FILE` for
+  data) and open `status-board/dist/preview.html` at phone and desktop width, in light and dark. Fix what looks wrong and
+  look again. Keep the existing components and colours.
+
 Checks after any change:
 
 ```bash
